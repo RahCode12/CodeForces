@@ -16,8 +16,7 @@ int main() {
             continue;
         }
         X[x] = y;
-
-    }
+    } 
     for(auto& [key,value]:X){
         if(s>key){
             s+= value;
