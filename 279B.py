@@ -14,7 +14,5 @@ while(r<n):
     else:
         sum_time -=time[l]
         l +=1
-        
-        
 
 print(hash)
