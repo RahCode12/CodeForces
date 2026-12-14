@@ -13,12 +13,9 @@ int main() {
     int two = 0;
     int ans = 0;
     int i{},j{};
-    array[0]==1?j++:i++;
     while(ones<n && two<n){
         if(array[ones] == 1){
-            ones++
-            twos 
-        }
+
     }
     cout<<ans;
     return 0;
