@@ -15,4 +15,3 @@ for i in range(no_day):
             else:
                 left = (left+right)//2
         print(left+1)
-    
