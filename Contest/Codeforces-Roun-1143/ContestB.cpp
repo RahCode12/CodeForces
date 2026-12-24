@@ -11,7 +11,6 @@ int main() {
     int n,m;
     cin>>n>>m;
     bool flag = true;
-
     vector<string>v(n);
     for(auto &s:v)cin>>s;
 
